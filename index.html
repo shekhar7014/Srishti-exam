@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>How was your exam?</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    font-family: Arial, sans-serif;
+  }
+
+  .box {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
+
+  h1 {
+    color: #c0392b;
+    margin-bottom: 25px;
+  }
+
+  button {
+    padding: 12px 28px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 10px;
+  }
+
+  #yes {
+    background: #e84393;
+    color: white;
+  }
+
+  #no {
+    background: #dfe6e9;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1>Hey Srishti 💖<br>How was your exam?</h1>
+  <button id="yes" onclick="yesClick()">Good 😊</button>
+  <button id="no" onclick="noClick()">Not good 😔</button>
+</div>
+
+<script>
+  function yesClick() {
+    document.body.innerHTML = `
+      <div style="
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+        text-align:center;
+      ">
+        <h1 style="color:white;">
+          I knew it 😄✨<br><br>
+          Proud of you 💖
+        </h1>
+      </div>
+    `;
+  }
+
+  function noClick() {
+    document.body.innerHTML = `
+      <div style="
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        background:linear-gradient(135deg,#a1c4fd,#c2e9fb);
+        text-align:center;
+        padding:20px;
+      ">
+        <h1 style="color:#2c3e50;">
+          It’s okay ❤️<br><br>
+          One exam doesn’t define you.<br>
+          You tried, and that matters 🌱<br><br>
+          I’m here if you want to talk 🙂
+        </h1>
+      </div>
+    `;
+  }
+</script>
+
+</body>
+</html>
